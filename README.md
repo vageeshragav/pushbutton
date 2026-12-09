@@ -134,7 +134,8 @@ void main(void)
 | Pressed | HIGH | HIGH | ON |
 
 ## Output
- <img width="1183" height="692" alt="image" src="https://github.com/user-attachments/assets/7312741f-a6dd-4bbc-a08c-1aeb9188e6b4" />
+<img width="313" height="437" alt="image" src="https://github.com/user-attachments/assets/2cc456e2-a35e-4614-8a82-7a7d70d80777" />
+
 
 ## Applications
 
